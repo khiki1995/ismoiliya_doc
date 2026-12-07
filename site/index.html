@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Заруриёти исмоилиён</title>
+<meta name="description" content="Дуоҳо, оятҳо ва қоидаҳои исмоилиён — бо тарҷума ба тоҷикӣ, русӣ ва англисӣ, бо тестҳо.">
+<meta name="theme-color" content="#fbfaf8">
+<meta name="color-scheme" content="light">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&family=Amiri:wght@400;700&display=swap&subset=cyrillic-ext" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Ба матн гузаштан</a>
+
+<header class="bar">
+  <a class="brand" href="#/" aria-label="Home">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><use href="#chorkhona"/></svg>
+    <span class="brand-name" data-i18n="brand">Заруриёт</span>
+  </a>
+  <nav class="nav" aria-label="Main">
+    <a href="#/read" data-nav="read" data-i18n="navRead">Китоб</a>
+    <a href="#/quiz" data-nav="quiz" data-i18n="navQuiz">Тестҳо</a>
+    <a href="#/saved" data-nav="saved" data-i18n="navSaved">Захираҳо</a>
+  </nav>
+  <div class="bar-tools">
+    <button class="icon-btn" id="searchBtn" type="button" aria-label="Search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+    </button>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="tg">Тҷ</button>
+      <button type="button" data-lang="ru">Ру</button>
+      <button type="button" data-lang="en">En</button>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<div class="search" id="search" hidden>
+  <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="searchLabel">
+    <label id="searchLabel" class="search-label" for="searchInput" data-i18n="searchLabel">Ҷустуҷӯ дар китоб</label>
+    <div class="search-row">
+      <input id="searchInput" type="search" autocomplete="off" spellcheck="false">
+      <button type="button" class="text-btn" id="searchClose" data-i18n="close">Пӯшидан</button>
+    </div>
+    <ol class="search-results" id="searchResults"></ol>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="chorkhona" viewBox="0 0 40 40">
+      <path d="M20 2l5 5-5 5-5-5zM20 28l5 5-5 5-5-5zM2 20l5-5 5 5-5 5zM28 20l5-5 5 5-5 5z" fill="currentColor"/>
+      <path d="M20 13l7 7-7 7-7-7z" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M20 18l2 2-2 2-2-2z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<script src="data/book.js"></script>
+<script src="data/quran.js"></script>
+<script src="data/tr-ru.js"></script>
+<script src="data/tr-en.js"></script>
+<script src="data/quiz.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

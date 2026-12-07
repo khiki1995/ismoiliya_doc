@@ -1,0 +1,26 @@
+{
+"c4s6": [
+  {"after": 1, "src": "img/fig-348.jpg", "cap": ["1. Ҳангоми даст дар мурда задан", "1. Первое прикосновение к умершему", "1. First touching the deceased"]},
+  {"after": 5, "src": "img/fig-351.jpg", "cap": ["2. Бараҳна кардани мурда", "2. Умершего раздевают, тело прикрыто", "2. Undressing the deceased, the body kept covered"]},
+  {"after": 8, "src": "img/fig-352.jpg", "cap": ["3. Дар тахта гузоштани мурда", "3. Умершего кладут на доску: голова выше, ноги ниже", "3. Laying the deceased on the board, head higher than the feet"]},
+  {"after": 11, "src": "img/fig-355.jpg", "cap": ["4. Об рехтан дар мурда", "4. Поливание водой: сначала рот, затем нос", "4. Pouring water: first the mouth, then the nose"]},
+  {"after": 14, "src": "img/fig-356.jpg", "cap": ["5. Ба паҳлӯи рост гардондан", "5. Поворот на правый бок", "5. Turning onto the right side"]},
+  {"after": 16, "src": "img/fig-359.jpg", "cap": ["6. Ба паҳлӯи чап гардондан", "6. Поворот на левый бок", "6. Turning onto the left side"]},
+  {"after": 19, "src": "img/fig-362.jpg", "cap": ["7. Ба пушт хобондан", "7. Умершего кладут на спину", "7. Laying the deceased on the back"]},
+  {"after": 22, "src": "img/fig-362.jpg", "cap": ["8. Таҳорат додан", "8. Омовение умершего", "8. Giving the deceased ablution"]},
+  {"after": 24, "src": "img/fig-366.jpg", "cap": ["9. Дуои оби таҳур", "9. Омовение чистой водой", "9. Washing with pure water"]},
+  {"after": 26, "src": "img/fig-367.jpg", "cap": ["10. Пӯшондан: лунгӣ, курта, салла", "10. Облачение: лунги (набедренная ткань), курта (рубаха), салла (чалма)", "10. Dressing: lungi (wrap), kurta (shirt), salla (turban)"]},
+  {"after": 29, "src": "img/fig-370.jpg", "cap": ["11. Дар кафан печондан", "11. Умершего заворачивают в саван", "11. Wrapping the deceased in the shroud"]},
+  {"after": 32, "src": "img/fig-371.jpg", "cap": ["12. Бастани кафан", "12. Саван завязывают", "12. Tying the shroud"]}
+],
+"c5s5": [
+  {"after": 3, "src": "img/fig-382.jpg", "cap": ["2. Дар тобут мондани майит", "2. Умершего кладут на погребальные носилки", "2. Placing the deceased on the bier"]},
+  {"after": 6, "src": "img/fig-385.jpg", "cap": ["3. Ба манзил даровардани майит", "3. Умершего опускают в могилу", "3. Lowering the deceased into the grave"]},
+  {"after": 9, "src": "img/fig-386.jpg", "cap": ["4. Кушодани бандҳо: аз тарафи пой ва аз тарафи сар", "4. Узлы развязывают: со стороны ног и со стороны головы", "4. Untying the knots: at the feet and at the head"]},
+  {"after": 10, "src": "img/fig-389.jpg", "cap": ["5. Пошнаҳо ва оринҷҳоро дар хок мондан, кулухро дар таги сар мондан", "5. Пятки и локти кладут на землю, ком земли — под голову", "5. Heels and elbows rest on the earth, a clod under the head"]},
+  {"after": 13, "src": "img/fig-390.jpg", "cap": ["6. Аз қабр баромадан", "6. Выход из могилы", "6. Climbing out of the grave"]}
+],
+"c8s1": [
+  {"after": 72, "src": "img/compiler.jpg", "cap": ["Қиматшоҳ Қадамшоев", "Киматшах Кадамшоев, составитель книги", "Qimatshoh Qadamshoev, compiler of the book"], "portrait": true}
+]
+}
