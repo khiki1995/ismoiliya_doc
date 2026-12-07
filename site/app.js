@@ -173,6 +173,18 @@
   }
   window.addEventListener('hashchange', route);
 
+  /* ---------- visit stats: count each section as its own page ---------- */
+  function countView() {
+    const h = location.hash.replace(/^#\/?/, '');
+    const path = '/' + h.split('/').slice(0, 2).join('/'); // e.g. /read/c8s1, /quiz/c1
+    const send = () => window.goatcounter.count({ path, title: document.title });
+    if (window.goatcounter && window.goatcounter.count) return send();
+    const s = document.querySelector('script[data-goatcounter]');
+    if (s) s.addEventListener('load', send, { once: true });
+  }
+  window.addEventListener('hashchange', countView);
+  countView();
+
   function setMain(html) {
     main.innerHTML = html;
     window.scrollTo(0, 0);

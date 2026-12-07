@@ -1,5 +1,5 @@
 /* Offline support: precache the app shell + data, cache Google Fonts on first use. */
-const VERSION = 'zr-v7';
+const VERSION = 'zr-v8';
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'data/book.js', 'data/quran.js', 'data/tr-ru.js', 'data/tr-en.js', 'data/quiz.js',
